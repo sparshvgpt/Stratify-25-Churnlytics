@@ -1,0 +1,251 @@
+CustomerID,TotalLogins,ActiveDays,TotalWatchTime,AvgWatchTimePerDay,ContentPreferenceMode,Location,HouseholdSize,PrimaryDevice,SubscriptionPlan,BillingCycle,IsAutoRenew,AvgWatchTimeLast7Days,WatchTimePerPerson
+CUST001,63,57,1354,36.42307692,Sports,East,3,Tablet,Basic,Quarterly,False,27.57142857,401.3333333
+CUST002,71,91,1875,32.96703297,Documentaries,East,1,Smart TV,Basic,Annually,True,11.571428569999997,1665.0
+CUST003,67,91,1633,30.30769231,Movies,North,4,Smart TV,Standard,Quarterly,True,10.571428569999997,378.25
+CUST004,93,91,5568,73.54945055,Sports,North,5,Tablet,Basic,Quarterly,True,69.14285714,1095.6
+CUST005,90,91,8363,104.2637363,Documentaries,North,5,Smart TV,Premium,Annually,True,70.0,1654.6
+CUST006,88,91,5078,68.16483516,TV Shows,Central,3,Smart TV,Basic,Annually,True,54.28571429,1642.666667
+CUST007,89,91,5149,68.94505495,Documentaries,North,2,Smart TV,Standard,Quarterly,True,45.28571429,2484.5
+CUST008,68,81,1723,34.51315789,TV Shows,Central,4,Web Browser,Basic,Monthly,True,18.71428571,400.75
+CUST009,67,91,1580,29.72527473,Documentaries,West,4,Smart TV,Basic,Quarterly,True,15.71428571,365.0
+CUST010,74,91,1892,33.15384615,Documentaries,West,3,Smart TV,Basic,Monthly,True,15.142857139999997,580.6666667
+CUST011,94,91,5321,70.83516484,Documentaries,Central,3,Smart TV,Standard,Annually,True,57.71428571,1723.666667
+CUST012,88,91,5194,69.43956044,Sports,South,3,Mobile,Standard,Monthly,True,58.71428571,1681.333333
+CUST013,43,21,586,36.625,Sports,North,4,Tablet,Basic,Monthly,True,20.857142860000003,116.5
+CUST014,71,91,1954,33.83516484,TV Shows,East,1,Smart TV,Basic,Annually,True,22.42857143,1744.0
+CUST015,81,91,4363,60.30769231,Sports,North,3,Tablet,Standard,Quarterly,True,62.71428571,1404.333333
+CUST016,67,91,1685,30.87912088,Sports,South,3,Mobile,Basic,Annually,True,12.571428569999997,511.6666667
+CUST017,86,91,4733,64.37362637,TV Shows,East,2,Smart TV,Standard,Quarterly,True,44.71428571,2276.5
+CUST018,88,91,5298,70.58241758,Sports,West,5,Smart TV,Standard,Quarterly,True,76.57142857,1041.6
+CUST019,90,91,5358,71.24175824,Documentaries,Central,4,Mobile,Standard,Annually,True,68.57142857,1309.5
+CUST020,86,91,4438,61.13186813,Sports,East,4,Web Browser,Standard,Quarterly,True,27.142857139999997,1079.5
+CUST021,69,91,1684,30.86813187,Sports,East,3,Web Browser,Basic,Monthly,True,20.0,511.3333333
+CUST022,69,91,1814,32.2967033,Sports,North,2,Smart TV,Basic,Annually,True,28.42857143,817.0
+CUST023,80,82,6848,100.8181818,TV Shows,East,2,Tablet,Premium,Annually,False,101.4285714,3334.0
+CUST024,87,91,5046,67.81318681,Documentaries,North,3,Mobile,Standard,Monthly,True,46.14285713999999,1632.0
+CUST025,90,91,4827,65.40659341,Movies,North,1,Web Browser,Standard,Annually,True,21.857142860000003,4617.0
+CUST026,91,91,5061,67.97802198,Documentaries,East,4,Web Browser,Standard,Monthly,True,61.14285714,1235.25
+CUST027,84,91,4561,62.48351648,Movies,North,1,Mobile,Standard,Annually,True,61.428571430000005,4351.0
+CUST028,91,91,5156,69.02197802,Documentaries,East,5,Smart TV,Standard,Quarterly,True,44.14285713999999,1013.2
+CUST029,43,23,580,33.88888889,Sports,East,2,Web Browser,Basic,Monthly,True,11.857142860000003,200.0
+CUST030,96,91,5537,73.20879121,Sports,North,3,Web Browser,Standard,Annually,True,49.428571430000005,1795.666667
+CUST031,70,91,1696,31.0,Sports,East,3,Tablet,Basic,Annually,True,13.428571430000003,515.3333333
+CUST032,47,40,796,30.88571429,Movies,East,3,Smart TV,Basic,Monthly,False,13.28571429,215.3333333
+CUST033,62,53,3798,89.125,Documentaries,East,1,Mobile,Premium,Quarterly,False,47.0,3588.0
+CUST034,45,21,1189,74.3125,Movies,East,4,Smart TV,Standard,Monthly,True,54.571428569999995,267.25
+CUST035,48,45,875,30.875,Movies,East,2,Mobile,Basic,Monthly,False,19.142857139999997,347.5
+CUST036,70,91,1745,31.53846154,TV Shows,North,4,Smart TV,Basic,Quarterly,True,22.142857139999997,406.25
+CUST037,96,91,5588,73.76923077,Movies,East,4,Mobile,Standard,Quarterly,True,61.28571429,1367.0
+CUST038,68,91,1597,29.91208791,TV Shows,West,4,Web Browser,Basic,Monthly,True,11.428571430000003,369.25
+CUST039,79,91,6770,86.75824176,Sports,South,3,Mobile,Premium,Monthly,True,66.14285714,2206.666667
+CUST040,90,91,4681,63.8021978,Documentaries,West,3,Mobile,Standard,Annually,True,26.142857139999997,1510.333333
+CUST041,71,91,1795,32.08791209,TV Shows,South,1,Mobile,Basic,Annually,True,15.428571430000003,1585.0
+CUST042,81,91,2035,34.72527473,Movies,North,2,Mobile,Basic,Monthly,True,23.57142857,927.5
+CUST043,88,91,8122,101.6153846,Sports,North,4,Tablet,Premium,Quarterly,True,75.71428571,2000.5
+CUST044,84,91,4651,63.47252747,Sports,East,4,Smart TV,Standard,Quarterly,True,38.85714286000001,1132.75
+CUST045,80,91,4533,62.17582418,Movies,West,3,Smart TV,Standard,Quarterly,True,19.857142860000003,1461.0
+CUST046,92,91,5322,70.84615385,Documentaries,South,3,Smart TV,Standard,Quarterly,True,53.14285713999999,1724.0
+CUST047,76,76,6713,106.1690141,Movies,Central,2,Smart TV,Premium,Monthly,True,70.85714286,3266.5
+CUST048,59,43,3418,98.63157895,Sports,East,2,Smart TV,Premium,Monthly,False,103.7142857,1619.0
+CUST049,78,91,4008,56.40659341,Documentaries,Central,2,Mobile,Standard,Quarterly,True,28.142857139999997,1914.0
+CUST050,57,60,986,28.56363636,Documentaries,North,1,Mobile,Basic,Monthly,True,14.71428571,776.0
+CUST051,49,27,2236,105.7272727,TV Shows,East,3,Mobile,Premium,Quarterly,True,99.7142857,695.3333333
+CUST052,71,91,1934,33.61538462,TV Shows,South,3,Smart TV,Basic,Monthly,True,37.71428571,594.6666667
+CUST053,79,91,2040,34.78021978,Movies,South,3,Smart TV,Basic,Monthly,True,27.71428571,630.0
+CUST054,91,91,8764,108.6703297,Documentaries,North,4,Smart TV,Premium,Quarterly,True,111.2857143,2161.0
+CUST055,83,91,7584,95.7032967,Movies,East,4,Mobile,Premium,Monthly,True,87.85714286,1866.0
+CUST056,71,91,1768,31.79120879,Documentaries,East,1,Web Browser,Basic,Monthly,True,27.57142857,1558.0
+CUST057,89,91,8294,103.5054945,Documentaries,East,2,Smart TV,Premium,Quarterly,True,89.57142857,4057.0
+CUST058,74,91,1848,32.67032967,Documentaries,North,5,Smart TV,Basic,Monthly,True,16.71428571,351.6
+CUST059,91,91,5237,69.91208791,Documentaries,East,2,Tablet,Standard,Monthly,True,55.28571429,2528.5
+CUST060,96,91,8956,110.7802198,Movies,Central,1,Mobile,Premium,Annually,True,62.0,8746.0
+CUST061,76,76,4161,70.22535211,TV Shows,East,1,Mobile,Standard,Monthly,True,77.0,3951.0
+CUST062,79,91,2112,35.57142857,Sports,South,5,Mobile,Basic,Annually,False,20.71428571,404.4
+CUST063,74,91,2069,35.0989011,TV Shows,East,2,Mobile,Basic,Monthly,True,15.428571430000003,944.5
+CUST064,77,91,2005,34.3956044,Movies,East,4,Mobile,Basic,Annually,True,14.428571430000003,471.25
+CUST065,90,91,5221,69.73626374,Documentaries,South,5,Smart TV,Standard,Annually,True,75.14285714,1026.2
+CUST066,73,91,1747,31.56043956,TV Shows,South,5,Mobile,Basic,Monthly,True,18.857142860000003,331.4
+CUST067,84,91,4759,64.65934066,TV Shows,East,4,Mobile,Standard,Monthly,True,74.57142857,1159.75
+CUST068,88,91,4830,65.43956044,Movies,East,3,Mobile,Standard,Monthly,True,42.28571429,1560.0
+CUST069,81,91,4390,60.6043956,Documentaries,South,3,Mobile,Standard,Monthly,True,43.571428569999995,1413.333333
+CUST070,69,75,1587,34.24285714,Documentaries,South,3,Tablet,Basic,Monthly,True,16.571428569999995,479.0
+CUST071,69,91,1795,32.08791209,Sports,West,5,Mobile,Basic,Monthly,True,17.0,341.0
+CUST072,75,91,2211,36.65934066,TV Shows,Central,4,Web Browser,Standard,Monthly,True,19.428571430000005,522.75
+CUST073,88,91,4685,63.84615385,Movies,Central,3,Mobile,Standard,Quarterly,False,66.14285714,1511.666667
+CUST074,63,86,1386,29.14814815,TV Shows,North,3,Web Browser,Basic,Monthly,False,23.0,412.0
+CUST075,71,91,1923,33.49450549,TV Shows,North,5,Smart TV,Basic,Monthly,True,28.42857143,366.6
+CUST076,78,91,7068,90.03296703,TV Shows,South,3,Tablet,Premium,Annually,True,84.28571429,2306.0
+CUST077,89,91,5120,68.62637363,Sports,North,3,Mobile,Standard,Annually,True,72.42857143,1656.666667
+CUST078,73,91,2006,34.40659341,TV Shows,West,4,Mobile,Basic,Monthly,True,27.142857139999997,471.5
+CUST079,94,91,5183,69.31868132,Sports,West,5,Mobile,Standard,Monthly,True,22.857142860000003,1018.6
+CUST080,74,91,2011,34.46153846,Sports,North,2,Smart TV,Basic,Monthly,True,7.857142860000003,915.5
+CUST081,91,91,7747,97.49450549,TV Shows,West,3,Smart TV,Premium,Monthly,True,113.8571429,2532.333333
+CUST082,86,91,4759,64.65934066,TV Shows,North,4,Smart TV,Standard,Monthly,True,22.71428571,1159.75
+CUST083,71,91,1712,31.17582418,TV Shows,Central,5,Web Browser,Basic,Monthly,True,19.142857139999997,324.4
+CUST084,71,91,1744,31.52747253,Sports,North,1,Web Browser,Basic,Monthly,True,17.28571429,1534.0
+CUST085,71,91,1854,32.73626374,Documentaries,Central,4,Smart TV,Basic,Annually,True,16.857142860000003,433.5
+CUST086,68,91,1636,30.34065934,TV Shows,West,1,Smart TV,Basic,Monthly,True,13.571428569999997,1426.0
+CUST087,71,91,1746,31.54945055,TV Shows,East,2,Smart TV,Basic,Quarterly,True,27.42857143,783.0
+CUST088,96,91,8949,110.7032967,Movies,East,4,Mobile,Premium,Quarterly,True,86.14285714,2207.25
+CUST089,83,91,6862,87.76923077,Sports,North,4,Web Browser,Premium,Annually,True,97.2857143,1685.5
+CUST090,69,91,1910,33.35164835,TV Shows,South,2,Smart TV,Standard,Monthly,True,17.857142860000003,865.0
+CUST091,87,91,4610,63.02197802,Documentaries,West,4,Smart TV,Standard,Annually,True,47.85714286000001,1122.5
+CUST092,82,84,7650,108.7974684,Sports,North,4,Tablet,Premium,Monthly,False,102.0,1882.5
+CUST093,82,91,4188,58.38461538,Sports,North,2,Web Browser,Basic,Quarterly,True,50.85714286000001,2004.0
+CUST094,69,67,3507,67.69354839,Documentaries,South,1,Tablet,Standard,Monthly,False,72.28571429,3297.0
+CUST095,70,91,2024,34.6043956,Movies,South,5,Smart TV,Basic,Annually,True,5.857142859999996,386.8
+CUST096,69,91,1666,30.67032967,Movies,North,2,Smart TV,Basic,Monthly,True,22.57142857,743.0
+CUST097,79,91,2135,35.82417582,Sports,East,3,Mobile,Basic,Monthly,True,17.571428569999995,661.6666667
+CUST098,66,62,3188,66.71929825,Sports,East,2,Smart TV,Basic,Monthly,True,48.14285713999999,1504.0
+CUST099,78,91,2212,36.67032967,Documentaries,Central,3,Mobile,Basic,Quarterly,True,19.0,687.3333333
+CUST100,76,91,1925,33.51648352,Movies,West,3,Smart TV,Basic,Annually,True,14.71428571,591.6666667
+CUST101,68,91,1674,30.75824176,Documentaries,East,5,Smart TV,Standard,Quarterly,True,15.428571430000003,316.8
+CUST102,78,86,3945,60.74074074,Movies,East,1,Tablet,Standard,Monthly,False,36.71428571,3735.0
+CUST103,81,91,7136,90.78021978,Documentaries,North,3,Mobile,Premium,Monthly,True,95.1428571,2328.666667
+CUST104,73,91,1772,31.83516484,TV Shows,South,2,Tablet,Basic,Monthly,True,5.0,796.0
+CUST105,86,91,4602,62.93406593,Movies,South,1,Tablet,Standard,Monthly,True,46.14285713999999,4392.0
+CUST106,87,91,4865,65.82417582,Documentaries,West,1,Smart TV,Standard,Monthly,True,44.571428569999995,4655.0
+CUST107,91,91,5135,68.79120879,Movies,Central,2,Smart TV,Standard,Monthly,False,66.0,2477.5
+CUST108,77,91,2052,34.91208791,Movies,Central,1,Mobile,Basic,Monthly,True,16.857142860000003,1842.0
+CUST109,82,91,4758,64.64835165,Movies,East,2,Smart TV,Standard,Quarterly,True,14.428571430000003,2289.0
+CUST110,72,91,1709,31.14285714,Movies,South,5,Smart TV,Basic,Monthly,True,13.71428571,323.8
+CUST111,69,91,1672,30.73626374,Movies,South,3,Mobile,Basic,Annually,True,11.428571430000003,507.3333333
+CUST112,91,91,8598,106.8461539,Sports,North,1,Mobile,Premium,Quarterly,True,84.14285714,8388.0
+CUST113,91,91,8275,103.2967033,TV Shows,North,1,Tablet,Premium,Monthly,True,69.42857143,8065.0
+CUST114,89,91,4925,66.48351648,Sports,East,2,Mobile,Standard,Annually,True,62.28571429,2372.5
+CUST115,75,91,5811,76.21978022,Documentaries,East,3,Mobile,Premium,Quarterly,True,35.71428571,1887.0
+CUST116,61,44,2472,72.23076923,Sports,East,4,Smart TV,Standard,Quarterly,False,47.14285713999999,588.0
+CUST117,90,91,5143,68.87912088,Documentaries,West,5,Smart TV,Standard,Annually,True,71.42857143,1010.6
+CUST118,65,91,1409,27.84615385,Sports,Central,4,Mobile,Standard,Quarterly,True,5.714285709999999,322.25
+CUST119,72,91,1957,33.86813187,TV Shows,Central,4,Mobile,Basic,Monthly,True,7.571428569999995,459.25
+CUST120,94,91,8369,104.3296703,Sports,North,4,Mobile,Premium,Annually,True,77.57142857,2062.25
+CUST121,69,91,1801,32.15384615,Movies,East,3,Smart TV,Basic,Annually,True,24.42857143,550.3333333
+CUST122,66,91,1763,31.73626374,TV Shows,West,5,Smart TV,Basic,Quarterly,True,19.71428571,334.6
+CUST123,82,91,4014,56.47252747,TV Shows,East,3,Tablet,Standard,Monthly,True,32.28571429,1288.0
+CUST124,89,91,5296,70.56043956,Sports,South,3,Smart TV,Standard,Monthly,True,77.14285714,1715.333333
+CUST125,48,29,1373,62.20833333,Documentaries,Central,2,Web Browser,Standard,Annually,True,18.71428571,596.5
+CUST126,87,91,4847,65.62637363,Movies,Central,2,Smart TV,Standard,Annually,True,39.0,2333.5
+CUST127,71,91,1792,32.05494505,Movies,South,3,Web Browser,Basic,Monthly,True,13.28571429,547.3333333
+CUST128,92,91,5538,73.21978022,TV Shows,Central,4,Web Browser,Standard,Monthly,True,58.71428571,1354.5
+CUST129,67,91,1773,31.84615385,Movies,East,3,Tablet,Basic,Annually,True,20.0,541.0
+CUST130,55,40,992,36.48571429,TV Shows,South,4,Web Browser,Basic,Monthly,False,33.42857143,218.0
+CUST131,90,91,5160,69.06593407,Documentaries,North,3,Smart TV,Standard,Annually,True,75.0,1670.0
+CUST132,91,91,5067,68.04395604,Movies,South,1,Web Browser,Standard,Annually,True,49.0,4857.0
+CUST133,72,91,1936,33.63736264,Documentaries,East,4,Tablet,Basic,Annually,True,14.28571429,454.0
+CUST134,47,25,1295,67.75,Movies,East,3,Mobile,Standard,Monthly,False,46.14285713999999,381.6666667
+CUST135,67,91,1587,29.8021978,Documentaries,East,1,Mobile,Basic,Monthly,True,18.28571429,1377.0
+CUST136,61,91,1268,26.2967033,TV Shows,East,4,Mobile,Basic,Annually,True,2.571428570000002,287.0
+CUST137,67,71,1659,36.5,Documentaries,East,1,Tablet,Basic,Monthly,False,23.57142857,1449.0
+CUST138,91,91,8271,103.2527473,Documentaries,North,3,Tablet,Premium,Quarterly,True,91.4285714,2707.0
+CUST139,88,91,7927,99.47252747,TV Shows,East,3,Smart TV,Premium,Monthly,True,112.4285714,2592.333333
+CUST140,76,91,1939,33.67032967,TV Shows,East,4,Smart TV,Basic,Monthly,True,19.857142860000003,454.75
+CUST141,66,87,1671,32.45121951,Movies,East,3,Smart TV,Basic,Monthly,True,11.28571429,507.0
+CUST142,70,89,1917,34.96428571,Documentaries,Central,3,Mobile,Basic,Monthly,False,33.28571429,589.0
+CUST143,83,81,6943,103.1973684,Documentaries,East,4,Smart TV,Premium,Quarterly,True,50.85714286000001,1705.75
+CUST144,54,31,1884,78.23076923,Movies,East,4,Tablet,Standard,Monthly,False,65.0,441.0
+CUST145,86,91,4983,67.12087912,Documentaries,West,2,Smart TV,Standard,Annually,True,78.71428571,2401.5
+CUST146,94,91,5311,70.72527473,Documentaries,North,3,Smart TV,Standard,Annually,True,62.428571430000005,1720.333333
+CUST147,71,91,1895,33.18681319,Documentaries,North,1,Tablet,Basic,Monthly,True,33.42857143,1685.0
+CUST148,80,91,6609,84.98901099,Documentaries,North,3,Web Browser,Premium,Monthly,True,60.28571429,2153.0
+CUST149,71,69,5575,98.359375,Documentaries,East,4,Web Browser,Premium,Quarterly,False,109.2857143,1363.75
+CUST150,69,91,1574,29.65934066,Movies,West,1,Tablet,Basic,Monthly,True,10.71428571,1364.0
+CUST151,84,91,4829,65.42857143,Movies,East,2,Mobile,Standard,Monthly,True,59.428571430000005,2324.5
+CUST152,92,91,5113,68.54945055,Documentaries,North,5,Tablet,Standard,Quarterly,True,46.428571430000005,1004.6
+CUST153,95,91,5777,75.84615385,Movies,West,3,Web Browser,Standard,Monthly,True,53.571428569999995,1875.666667
+CUST154,75,91,2208,36.62637363,Sports,Central,4,Mobile,Basic,Quarterly,True,9.28571429,522.0
+CUST155,92,91,5366,71.32967033,TV Shows,Central,4,Mobile,Standard,Quarterly,True,67.42857143,1311.5
+CUST156,71,91,1701,31.05494505,Sports,East,1,Smart TV,Basic,Quarterly,False,15.0,1491.0
+CUST157,61,42,2487,75.72972973,Sports,East,3,Web Browser,Basic,Quarterly,False,73.14285714,779.0
+CUST158,73,91,1989,34.21978022,Movies,East,2,Mobile,Basic,Quarterly,True,25.142857139999997,904.5
+CUST159,86,88,7763,105.6385542,Sports,East,1,Web Browser,Premium,Quarterly,True,80.85714286,7553.0
+CUST160,86,91,4618,63.10989011,TV Shows,Central,4,Smart TV,Standard,Monthly,True,59.85714286,1124.5
+CUST161,88,91,7898,99.15384615,Sports,North,5,Smart TV,Premium,Monthly,True,109.2857143,1561.6
+CUST162,82,91,4805,66.875,Documentaries,North,1,Tablet,Standard,Monthly,True,52.85714286000001,4595.0
+CUST163,77,91,4153,58.0,Documentaries,West,2,Mobile,Standard,Annually,True,60.428571430000005,1986.5
+CUST164,53,34,2513,93.37931034,TV Shows,Central,3,Web Browser,Premium,Quarterly,False,82.57142857,787.6666667
+CUST165,68,91,1849,32.68131868,TV Shows,Central,2,Web Browser,Basic,Annually,True,24.71428571,834.5
+CUST166,84,91,7194,91.41758242,Documentaries,Central,3,Smart TV,Premium,Quarterly,True,66.0,2348.0
+CUST167,91,91,4845,65.6043956,Documentaries,North,1,Mobile,Standard,Monthly,True,37.0,4635.0
+CUST168,67,91,1761,31.71428571,Sports,South,4,Smart TV,Basic,Quarterly,True,19.0,410.25
+CUST169,53,33,2699,102.8214286,Documentaries,East,3,Tablet,Premium,Monthly,True,66.85714286,849.6666667
+CUST170,89,91,4895,66.15384615,TV Shows,North,4,Tablet,Standard,Monthly,True,49.571428569999995,1193.75
+CUST171,69,91,1712,31.17582418,Sports,East,4,Tablet,Basic,Monthly,True,11.142857139999997,398.0
+CUST172,89,91,4874,65.92307692,Documentaries,South,5,Mobile,Standard,Quarterly,True,50.28571429,956.8
+CUST173,65,91,1502,28.86813187,Sports,East,5,Smart TV,Basic,Annually,True,8.0,282.4
+CUST174,71,91,2010,34.45054945,Documentaries,East,3,Web Browser,Basic,Quarterly,True,27.142857139999997,620.0
+CUST175,91,91,8345,104.0659341,Sports,East,1,Web Browser,Premium,Annually,True,65.14285714,8135.0
+CUST176,51,33,870,37.5,Movies,South,4,Smart TV,Basic,Monthly,False,32.0,187.5
+CUST177,78,91,1910,33.35164835,TV Shows,West,5,Smart TV,Basic,Monthly,True,26.857142860000003,364.0
+CUST178,47,37,670,28.4375,Sports,Central,4,Web Browser,Basic,Quarterly,True,7.714285709999999,137.5
+CUST179,80,91,2274,37.35164835,TV Shows,East,5,Smart TV,Basic,Annually,True,19.142857139999997,436.8
+CUST180,95,91,5661,74.57142857,Documentaries,North,1,Mobile,Standard,Monthly,True,59.85714286,5451.0
+CUST181,86,91,7467,94.41758242,Sports,South,3,Mobile,Premium,Quarterly,True,61.71428571,2439.0
+CUST182,81,91,7087,90.24175824,Documentaries,East,4,Mobile,Premium,Monthly,True,77.0,1741.75
+CUST183,92,91,5394,71.63736264,Documentaries,North,5,Smart TV,Standard,Monthly,False,33.57142857,1060.8
+CUST184,89,91,5104,68.45054945,Movies,East,3,Smart TV,Standard,Monthly,True,41.571428569999995,1651.333333
+CUST185,90,91,8524,106.032967,Movies,East,2,Mobile,Premium,Annually,True,71.71428571,4172.0
+CUST186,75,91,1905,33.2967033,Movies,Central,4,Smart TV,Basic,Annually,True,22.0,446.25
+CUST187,70,91,1697,31.01098901,Movies,Central,4,Mobile,Basic,Monthly,True,13.857142860000003,394.25
+CUST188,87,91,4568,62.56043956,Documentaries,West,5,Smart TV,Standard,Monthly,False,37.85714286000001,895.6
+CUST189,85,91,7542,95.24175824,Documentaries,East,4,Mobile,Premium,Annually,True,98.8571429,1855.5
+CUST190,84,91,4485,61.64835165,TV Shows,North,5,Smart TV,Standard,Annually,True,34.0,879.0
+CUST191,71,91,1970,34.01098901,Documentaries,West,2,Smart TV,Basic,Annually,True,26.57142857,895.0
+CUST192,80,91,2045,34.83516484,Sports,Central,3,Smart TV,Basic,Quarterly,True,26.142857139999997,631.6666667
+CUST193,70,91,1825,32.41758242,Movies,West,5,Tablet,Basic,Quarterly,True,22.857142860000003,347.0
+CUST194,87,91,7347,93.0989011,Documentaries,North,3,Mobile,Premium,Monthly,True,80.71428571,2399.0
+CUST195,70,91,1948,33.76923077,Sports,North,4,Web Browser,Basic,Quarterly,True,26.28571429,457.0
+CUST196,75,91,1974,34.05494505,Movies,North,5,Tablet,Basic,Monthly,True,18.0,376.8
+CUST197,82,91,4705,64.06593407,TV Shows,North,5,Smart TV,Standard,Quarterly,True,40.85714286000001,923.0
+CUST198,92,91,5344,71.08791209,Sports,North,4,Smart TV,Basic,Monthly,True,70.42857143,1306.0
+CUST199,88,91,7394,93.61538462,Movies,North,4,Smart TV,Premium,Annually,True,89.28571429,1818.5
+CUST200,72,91,1754,31.63736264,Sports,South,2,Mobile,Basic,Quarterly,True,8.714285709999999,787.0
+CUST201,67,77,1668,34.83333333,Documentaries,East,5,Web Browser,Basic,Quarterly,True,15.28571429,315.6
+CUST202,81,91,4512,61.94505495,Movies,North,4,Tablet,Standard,Monthly,True,70.85714286,1098.0
+CUST203,70,91,1888,33.10989011,Documentaries,North,3,Web Browser,Basic,Monthly,True,18.857142860000003,579.3333333
+CUST204,90,91,5147,68.92307692,Movies,East,5,Mobile,Basic,Monthly,True,34.71428571,1011.4
+CUST205,75,91,2006,34.40659341,TV Shows,South,2,Smart TV,Basic,Quarterly,True,12.571428569999997,913.0
+CUST206,60,60,1132,31.21818182,Sports,East,3,Tablet,Basic,Monthly,True,12.0,327.3333333
+CUST207,95,91,8337,103.978022,Documentaries,East,5,Mobile,Premium,Annually,True,94.0,1649.4
+CUST208,87,91,8113,101.5164835,Sports,West,1,Mobile,Premium,Monthly,False,77.57142857,7903.0
+CUST209,89,91,5365,71.31868132,Sports,South,2,Web Browser,Standard,Annually,True,72.71428571,2592.5
+CUST210,90,91,5311,70.72527473,Movies,Central,3,Web Browser,Standard,Annually,True,64.85714286,1720.333333
+CUST211,87,91,4824,65.37362637,TV Shows,North,5,Smart TV,Standard,Quarterly,True,70.85714286,946.8
+CUST212,91,91,4796,65.06593407,Movies,North,4,Smart TV,Standard,Monthly,True,32.28571429,1169.0
+CUST213,55,32,1862,75.07407407,Movies,North,4,Tablet,Standard,Monthly,False,48.28571429,435.5
+CUST214,82,91,4675,63.73626374,Documentaries,North,3,Mobile,Basic,Annually,True,55.28571429,1508.333333
+CUST215,57,36,1109,43.03225806,Movies,South,1,Mobile,Basic,Monthly,True,18.28571429,899.0
+CUST216,86,91,5031,67.64835165,Movies,West,4,Smart TV,Standard,Annually,True,86.14285714,1227.75
+CUST217,88,91,5164,69.10989011,Documentaries,North,2,Mobile,Standard,Quarterly,True,48.428571430000005,2492.0
+CUST218,94,91,8214,102.6263736,Documentaries,North,4,Tablet,Premium,Quarterly,True,108.5714286,2023.5
+CUST219,71,91,1825,32.41758242,Movies,East,4,Mobile,Basic,Monthly,True,6.142857139999997,426.25
+CUST220,83,91,4452,61.28571429,Movies,West,5,Mobile,Standard,Annually,True,33.0,872.4
+CUST221,82,91,4492,61.72527473,Documentaries,East,4,Mobile,Basic,Quarterly,True,61.14285714,1093.0
+CUST222,92,91,5329,70.92307692,Documentaries,East,3,Tablet,Standard,Annually,True,29.57142857,1726.333333
+CUST223,75,91,2186,36.38461538,Sports,Central,3,Web Browser,Basic,Annually,True,27.57142857,678.6666667
+CUST224,60,66,1288,32.18032787,Documentaries,East,3,Web Browser,Basic,Quarterly,False,9.0,379.3333333
+CUST225,90,91,5307,70.68131868,TV Shows,East,2,Mobile,Standard,Annually,True,78.71428571,2563.5
+CUST226,86,91,7362,93.26373626,Sports,West,1,Mobile,Premium,Quarterly,True,105.4285714,7152.0
+CUST227,81,91,4489,61.69230769,Documentaries,South,2,Smart TV,Standard,Annually,True,65.0,2154.5
+CUST228,85,91,7521,95.01098901,Sports,North,5,Mobile,Premium,Monthly,True,101.5714286,1486.2
+CUST229,72,91,2066,35.06593407,Documentaries,West,3,Smart TV,Basic,Annually,True,19.428571430000005,638.6666667
+CUST230,75,91,2025,34.61538462,Documentaries,North,3,Smart TV,Basic,Monthly,True,24.28571429,625.0
+CUST231,93,91,8684,107.7912088,Sports,Central,4,Smart TV,Premium,Monthly,True,81.42857143,2141.0
+CUST232,89,91,8095,101.3186813,Documentaries,East,4,Mobile,Premium,Annually,True,83.42857143,1993.75
+CUST233,86,91,5123,68.65934066,Movies,North,3,Web Browser,Standard,Monthly,True,63.71428571,1657.666667
+CUST234,91,91,4908,66.2967033,Movies,South,5,Mobile,Standard,Monthly,True,39.85714286000001,963.6
+CUST235,58,69,1260,30.9375,Movies,South,3,Web Browser,Basic,Monthly,False,14.71428571,370.0
+CUST236,68,91,1464,28.45054945,Movies,North,4,Smart TV,Basic,Monthly,True,7.142857139999997,336.0
+CUST237,83,91,7660,96.53846154,Documentaries,Central,1,Smart TV,Premium,Monthly,True,81.85714286,7450.0
+CUST238,69,91,1713,31.18681319,Sports,West,4,Smart TV,Basic,Monthly,True,40.28571429,398.25
+CUST239,88,91,4984,67.13186813,TV Shows,Central,5,Smart TV,Standard,Annually,True,65.14285714,978.8
+CUST240,83,91,2339,38.06593407,TV Shows,West,4,Web Browser,Basic,Quarterly,True,23.71428571,554.75
+CUST241,80,91,2327,37.93406593,Sports,East,5,Tablet,Basic,Monthly,False,31.71428571,447.4
+CUST242,91,91,5302,70.62637363,Sports,East,5,Smart TV,Standard,Quarterly,True,67.85714286,1042.4
+CUST243,80,91,4080,57.1978022,Documentaries,Central,4,Mobile,Standard,Annually,True,34.85714286000001,990.0
+CUST244,90,91,8304,103.6153846,Sports,South,2,Smart TV,Premium,Monthly,True,111.0,4062.0
+CUST245,90,91,7644,96.36263736,TV Shows,East,4,Web Browser,Premium,Monthly,True,51.14285713999999,1881.0
+CUST246,76,91,1922,33.48351648,Documentaries,North,3,Mobile,Basic,Monthly,True,17.571428569999995,590.6666667
+CUST247,46,30,657,31.68,Movies,East,1,Mobile,Basic,Monthly,True,9.0,447.0
+CUST248,76,76,6424,102.0985916,Movies,North,3,Smart TV,Premium,Quarterly,True,73.57142857,2091.333333
+CUST249,77,91,4140,57.85714286,Movies,West,3,Mobile,Standard,Monthly,True,39.571428569999995,1330.0
+CUST250,91,91,5272,71.3956044,Documentaries,East,3,Web Browser,Standard,Quarterly,True,43.14285713999999,1710.666667
